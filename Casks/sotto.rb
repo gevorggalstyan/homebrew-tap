@@ -17,6 +17,12 @@ cask "sotto" do
 
   app "Sotto.app"
 
+  postflight do
+    system_command "/usr/bin/xattr",
+                   args: ["-dr", "com.apple.quarantine", "#{appdir}/Sotto.app"],
+                   sudo: false
+  end
+
   zap trash: [
     "~/Library/Application Support/am.galstyan.sotto",
     "~/Library/Preferences/am.galstyan.sotto.plist",
