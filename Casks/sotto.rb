@@ -1,6 +1,6 @@
 cask "sotto" do
-  version "0.2.2"
-  sha256 "5fdcb028c4d2efa9ddbcf6c48462012ef883480a96230618db7af657dd7c00be"
+  version "0.3.0"
+  sha256 "1bd748be32afbdf59453b8be4f574ed45f4b668c0edd6ef6a120905d9c747b38"
 
   url "https://github.com/gevorggalstyan/sotto/releases/download/v#{version}/Sotto_#{version}_aarch64.dmg"
   name "Sotto"
